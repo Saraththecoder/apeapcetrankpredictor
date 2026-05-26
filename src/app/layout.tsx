@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'AP EAPCET 2026 Rank Predictor' }],
   },
   twitter: { card: 'summary_large_image', creator: '@eapcethub' },
-  verification: { google: 'your-google-verification-token' },
+  verification: { google: '6y3tKDOBduxhMR0deKupvlabhGS4q4wI3MuNS45m0hY' },
 };
 
 const webAppSchema = {

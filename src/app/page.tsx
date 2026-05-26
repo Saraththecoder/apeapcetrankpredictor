@@ -47,7 +47,6 @@ const breadcrumbSchema = {
 };
 
 const stats = [
-  { value: '3L+', label: 'Students annually' },
   { value: '75:25', label: 'Official weightage' },
   { value: '160', label: 'EAPCET max marks' },
   { value: 'Free', label: 'Always & forever' },
