@@ -13,7 +13,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'AP EAPCET 2026 Expected Cutoff Ranks',
   description: 'Category-wise and branch-wise expected AP EAPCET cutoff ranks for top engineering colleges.',
-  url: 'https://eapcet-rank-predictor.example.com/ap-eapcet-cutoff',
+  url: 'https://apeapcetrankpredictor.vercel.app/ap-eapcet-cutoff',
   author: { '@type': 'Organization', name: 'EAPCET Hub' },
 };
 
@@ -21,8 +21,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://eapcet-rank-predictor.example.com/' },
-    { '@type': 'ListItem', position: 2, name: 'Cutoff Analysis', item: 'https://eapcet-rank-predictor.example.com/ap-eapcet-cutoff' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://apeapcetrankpredictor.vercel.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Cutoff Analysis', item: 'https://apeapcetrankpredictor.vercel.app/ap-eapcet-cutoff' },
   ],
 };
 

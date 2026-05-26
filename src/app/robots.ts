@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: '/_next/',
     },
-    sitemap: 'https://eapcet-rank-predictor.example.com/sitemap.xml',
+    sitemap: 'https://apeapcetrankpredictor.vercel.app/sitemap.xml',
   };
 }

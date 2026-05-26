@@ -43,7 +43,7 @@ const faqSchema = {
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
-  itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://eapcet-rank-predictor.example.com/' }],
+  itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://apeapcetrankpredictor.vercel.app/' }],
 };
 
 const stats = [

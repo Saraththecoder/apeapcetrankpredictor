@@ -13,7 +13,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'Top Engineering Colleges Accepting AP EAPCET 2026',
   description: 'Discover the premier universities and private colleges admitting students through AP EAPCET.',
-  url: 'https://eapcet-rank-predictor.example.com/ap-eapcet-colleges',
+  url: 'https://apeapcetrankpredictor.vercel.app/ap-eapcet-colleges',
   author: { '@type': 'Organization', name: 'EAPCET Hub' },
 };
 
@@ -21,8 +21,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://eapcet-rank-predictor.example.com/' },
-    { '@type': 'ListItem', position: 2, name: 'Top Colleges', item: 'https://eapcet-rank-predictor.example.com/ap-eapcet-colleges' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://apeapcetrankpredictor.vercel.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Top Colleges', item: 'https://apeapcetrankpredictor.vercel.app/ap-eapcet-colleges' },
   ],
 };
 

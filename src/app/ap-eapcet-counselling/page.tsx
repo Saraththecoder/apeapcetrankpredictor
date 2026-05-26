@@ -13,7 +13,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'AP EAPCET 2026 Counselling Process',
   description: 'Complete step-by-step guide to AP EAPCET 2026 counselling, from fee payment to college reporting.',
-  url: 'https://eapcet-rank-predictor.example.com/ap-eapcet-counselling',
+  url: 'https://apeapcetrankpredictor.vercel.app/ap-eapcet-counselling',
   author: { '@type': 'Organization', name: 'EAPCET Hub' },
 };
 
@@ -21,8 +21,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://eapcet-rank-predictor.example.com/' },
-    { '@type': 'ListItem', position: 2, name: 'Counselling Guide', item: 'https://eapcet-rank-predictor.example.com/ap-eapcet-counselling' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://apeapcetrankpredictor.vercel.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Counselling Guide', item: 'https://apeapcetrankpredictor.vercel.app/ap-eapcet-counselling' },
   ],
 };
 

@@ -13,7 +13,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'AP EAPCET 2026 Marks vs Rank Analysis – Complete Score Distribution',
   description: 'Comprehensive marks vs rank data for AP EAPCET 2026 with student density, rank bounds, and EAPCET score equivalents.',
-  url: 'https://eapcet-rank-predictor.example.com/marks-vs-rank',
+  url: 'https://apeapcetrankpredictor.vercel.app/marks-vs-rank',
   author: { '@type': 'Organization', name: 'EAPCET Hub' },
   publisher: { '@type': 'Organization', name: 'EAPCET Hub' },
 };
@@ -22,8 +22,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://eapcet-rank-predictor.example.com/' },
-    { '@type': 'ListItem', position: 2, name: 'Marks vs Rank', item: 'https://eapcet-rank-predictor.example.com/marks-vs-rank' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://apeapcetrankpredictor.vercel.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Marks vs Rank', item: 'https://apeapcetrankpredictor.vercel.app/marks-vs-rank' },
   ],
 };
 

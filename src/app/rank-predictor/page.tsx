@@ -14,7 +14,7 @@ const toolSchema = {
   '@context': 'https://schema.org',
   '@type': 'EducationalApplication',
   name: 'AP EAPCET 2026 Rank Predictor',
-  url: 'https://eapcet-rank-predictor.example.com/rank-predictor',
+  url: 'https://apeapcetrankpredictor.vercel.app/rank-predictor',
   applicationCategory: 'EducationalApplication',
   educationalAlignment: { '@type': 'AlignmentObject', educationalFramework: 'APSCHE', targetName: 'AP EAPCET 2026 Admissions' },
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
@@ -24,8 +24,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://eapcet-rank-predictor.example.com/' },
-    { '@type': 'ListItem', position: 2, name: 'Rank Predictor', item: 'https://eapcet-rank-predictor.example.com/rank-predictor' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://apeapcetrankpredictor.vercel.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Rank Predictor', item: 'https://apeapcetrankpredictor.vercel.app/rank-predictor' },
   ],
 };
 

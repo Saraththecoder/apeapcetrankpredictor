@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://eapcet-rank-predictor.example.com';
+  const baseUrl = 'https://apeapcetrankpredictor.vercel.app';
   const routes = [
     '',
     '/rank-predictor',

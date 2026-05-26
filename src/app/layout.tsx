@@ -7,7 +7,7 @@ import Footer from '@/components/Footer';
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://eapcet-rank-predictor.example.com'),
+  metadataBase: new URL('https://apeapcetrankpredictor.vercel.app'),
   title: {
     template: '%s | EAPCET Hub 2026',
     default: 'AP EAPCET 2026 Rank Predictor & College Guide | EAPCET Hub',
@@ -32,7 +32,7 @@ const webAppSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'AP EAPCET 2026 Rank Predictor',
-  url: 'https://eapcet-rank-predictor.example.com',
+  url: 'https://apeapcetrankpredictor.vercel.app',
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'All',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
@@ -44,7 +44,7 @@ const orgSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'EAPCET Hub',
-  url: 'https://eapcet-rank-predictor.example.com',
+  url: 'https://apeapcetrankpredictor.vercel.app',
   description: 'Educational analytics platform for AP EAPCET aspirants.',
 };
 
