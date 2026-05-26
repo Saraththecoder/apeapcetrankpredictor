@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-float: float 12s infinite alternate ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(5%, 10%) scale(1.05); }
+}
+
+:root {
+  --font-family: var(--font-inter), 'Inter', system-ui, -apple-system, sans-serif;
+  --bg-grid-color: rgba(0, 0, 0, 0.03);
+}
+
+.dark {
+  --bg-grid-color: rgba(255, 255, 255, 0.02);
+}
+
+body {
+  font-family: var(--font-family);
+  overflow-x: hidden;
+}
+
+/* Custom Grid Mesh background helper */
+.bg-grid-pattern {
+  background-size: 30px 30px;
+  background-image: 
+    linear-gradient(to right, var(--bg-grid-color) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--bg-grid-color) 1px, transparent 1px);
+}
+
+/* Glassmorphism */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.dark .glass-panel {
+  background: rgba(9, 9, 11, 0.65);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Focus outline helpers */
+*:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 4px;
+}
